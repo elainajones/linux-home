@@ -217,6 +217,11 @@ nnoremap <silent> <Tab>l :tabm +1<CR>
 "     autocmd FileType markdown let @t='0wv$hyo- [pA](#pA)v?#uv$h:s/\%V /-/g | s/\%V[*!&\.]\+//g0'
 "     autocmd FileType markdown nnoremap <buffer> toc @t
 " augroup END
+augroup insert_date
+    autocmd!
+    " td = time/date
+    autocmd FileType markdown,text nnoremap td :r!date +'\%F'<CR>
+augroup END
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " Tabs
